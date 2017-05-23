@@ -34,8 +34,20 @@ Un mot sur un cas particulier : MedShakeEHR étant multiutilisateur, il faut pr�
 
 ## Exploiter le modèle de données
 
-À suivre ...
+### Tout est formulaire
 
+Quand on crée un modèle de données, c'est pour pouvoir l'exploiter ! Et pour fournir des données, disons-le autrement dans le contexte qui nous intéresse ici, pour remplir un dossier patient, il faut un formulaire qui permet la saisie ! 
 
+C'est là qu'intervient le second gros atout de MedShakeEHR : son outil de génération automatique de questionnaire à partir du modèle de données.  
+J'ai décidé de faire relativement simple : je suis nutritionniste et pour mes consultations, je ne souhaite recueillir qu'un motif de consultation, un poids, une taille, puis quelques remarques écrites librement. Pour cela dans mon modèle de données j'ai créé les champs motif, poids, taille, observation libre. Comme je suis malin, j'ai aussi ajouté IMC ... mais nous y reviendrons.  
+J'ai par la suite basculé dans l'éditeur de formulaire, j'en ai créé un nouvel intitulé "consultation simple" et j'ai rentré en respectant la syntaxe l'index numérique de chaque champ à la position où je souhaitais qu'il apparaisse à l'écran : en première ligne le motif sur toute la largeur. En deuxième le poids, la taille et l'IMC. En dernière ligne, les observations libres sur toute la largeur également.  
+J'ai validé, ma création et je suis retourné dans un dossier patient. J'ai regardé mon formulaire prêt à l'emploi. 
 
- 
+Mais comme je suis feignant, vous ne pensiez tout de même pas que j'allais calculer à chaque fois l'IMC ?!
+MedShake EHR m'a attribué un identifiant chiffré pour mon formulaire de consultation simple, le 5. J'ai créé un fichier JavaScript 5.js qui est automatiquement activé à chaque fois que j'utilise ce questionnaire : dès que poids et taille sont présents, l'IMC s'affiche puis se sauvegarde quand je valide ma consultation. 
+
+Voilà comment sur MedShakeEHR on passe d'un modèle de données à des formulaires interactifs. 
+
+Cela est tellement pratique que tout dans le logiciel se base sur ce modèle : paiement, modèle de courrier, indexation des documents reçus ... même le formulaire de login des utilisateurs ...
+
+A suivre !
