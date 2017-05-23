@@ -40,7 +40,7 @@ Quand on crée un modèle de données, c'est pour pouvoir l'exploiter ! Et pour 
 
 C'est là qu'intervient le second gros atout de MedShakeEHR : son outil de génération automatique de questionnaire à partir du modèle de données.  
 J'ai décidé de faire relativement simple : je suis nutritionniste et pour mes consultations, je ne souhaite recueillir qu'un motif de consultation, un poids, une taille, puis quelques remarques écrites librement. Pour cela dans mon modèle de données j'ai créé les champs motif, poids, taille, observation libre. Comme je suis malin, j'ai aussi ajouté IMC ... mais nous y reviendrons.  
-J'ai par la suite basculé dans l'éditeur de formulaire, j'en ai créé un nouvel intitulé "consultation simple" et j'ai rentré en respectant la syntaxe l'index numérique de chaque champ à la position où je souhaitais qu'il apparaisse à l'écran : en première ligne le motif sur toute la largeur. En deuxième le poids, la taille et l'IMC. En dernière ligne, les observations libres sur toute la largeur également.  
+J'ai par la suite basculé dans l'éditeur de formulaire, j'en ai créé un nouveau intitulé "consultation simple" et j'ai rentré en respectant la syntaxe l'index numérique de chaque champ à la position où je souhaitais qu'il apparaisse à l'écran : en première ligne le motif sur toute la largeur. En deuxième le poids, la taille et l'IMC. En dernière ligne, les observations libres sur toute la largeur également.  
 J'ai validé, ma création et je suis retourné dans un dossier patient. J'ai regardé mon formulaire prêt à l'emploi. 
 
 Mais comme je suis feignant, vous ne pensiez tout de même pas que j'allais calculer à chaque fois l'IMC ?!
