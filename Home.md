@@ -13,6 +13,8 @@ MedShakeEHR est construit comme un site web. Il s'utilise via la fenêtre d'un n
 Autre avantage : MedshakeEHR peut s'utiliser sur n'importe quel périphérique : là où un navigateur internet peut être utilisé, MedShakeEHR peut être utilisé.
 
 Enfin, en se basant sur les technologies du web, MedShakeEHR repose sur ce qui est surement le plus robuste dans l'informatique d'aujourd'hui : les logiciels web. Bien installés et configurés, ils sont capables de fonctionner plusieurs années sans arrêt, sans plantage et sans baisse de performance au fil du temps. Quoi de mieux pour construire en 2017 un logiciel professionnel durable et performant ?   
+
+Pour en savoir plus sur la conception de MedShakeEHR, vous pouvez consulter [Philosophie de conception de MedShakeEHR](https://github.com/MedShake/MedShakeEHR-base/wiki/Philosophie-de-conception-de-MedShakeEHR).
   
 ## Comment quitter MedShakeEHR ?
 
