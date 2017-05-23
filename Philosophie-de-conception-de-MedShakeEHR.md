@@ -1,0 +1,41 @@
+# Philosophie de conception de MedShakeEHR
+
+## Stockage des données
+
+### Un stockage sans limites grâce à un modèle de données
+
+La plupart du temps, quand on regarde comment sont construites les applications qui gèrent des données sur les personnes, qu'il s'agisse d'EHR ou pas, on se trouve devant des tables de base de données bien structurées (une colonne pour le nom, une colonne pour le prénom, une colonne pour la date de naissance) et surtout parfaitement rigides !
+Ainsi s'il s'agit du jour au lendemain de stocker une nouvelle donnée, par exemple le prénom de la belle-mère, il faut agir profondément dans le système en modifiant la base de données. 
+
+MedShakeEHR est construit dès le départ pour aller totalement à l'encontre de ce principe pour obtenir une flexibilité absolue, et donc une certaine universalité dans les possibilités offertes. Il stocke toutes ses données dans une unique table qui, de façon caricaturale, lie le type de la donnée (identifié par une valeur numérique) à une valeur.  
+
+Imaginons la patiente Karen PAGE née le 01/04/1964.  
+MedShake stockera ces informations dans la table des données de la façon suivante :  
+2 => PAGE  
+3 => Karen  
+8 => 01/04/1964  
+
+Bien sûr le type 2 qui correspond au nom de famille ne tombe pas du ciel. Ce chiffre est là parce que vous avez construit (ou nous l'avons fait pour vous dans un module que vous utilisez) votre modèle de données et que le champ Nom de famille s'est vu attribuer l'index n°2 par le système. 
+
+Cela veut dire que si un jour, vous avez besoin de connaitre et de recueillir une nouvelle information sur votre patient, par exemple le nom de son employeur, vous la créerez en un clic dans la configuration du logiciel. Le système lui attribuera un index chiffré (par exemple 250) et quand vous entrerez cette donnée sur sa fiche, il sera stocké en base dans une nouvelle ligne :    
+250 => Nelson & Murdock    
+
+### Un stockage tout en finesse
+
+Vous l'aurez donc compris, dans MedShakeEHR, on peut stocker tout est n'importe quoi tant qu'on a défini un modèle de données pour cela. S'il vous plait de définir un modèle de données pour chaque mandibule avec la présence de chaque dent, alors faites-le (nous reviendrons plus bas sur comment on exploite le modèle créé) ! 
+
+Mais stocker des données est une chose, gérer leur péremption en est une autre. Dans un modèle rigide de stockage comme il a été évoqué en contre-exemple de ce que fait MedShake, on remplace souvent la donnée sans autre forme de procès. Si demain votre patiente Karen PAGE se marie, on supprime PAGE de la table et on le remplace par son nouveau nom. Au mieux un système souvent compliqué stocke la valeur précédente au fin fond d'une table de sauvegarde. 
+
+Dans MedShakeEHR, rien de tout cela. Quand vous créez dans votre modèle de données un champ, par exemple la tension artérielle, vous définissez aussi pour ce champ une durée de vie. Dans le cas présent de la tension, vous pourriez indiquer 60 secondes. 
+Ainsi si vous notez la tension de votre patiente dans son dossier, pendant 60 secondes la valeur indiquée est modifiable. Toute saisie remplace la précédente. Mais au-delà de 60 secondes, une nouvelle ligne est créée et la valeur précédente est marquée en base comme "périmée".  
+Vous l'avez saisi : voilà un bel historique qui se constitue sans même que vous ayez à y penser.  
+
+Un mot sur un cas particulier : MedShakeEHR étant multiutilisateur, il faut préciser ici que la donnée entrée par un utilisateur X ne peut être supprimée par Y : une nouvelle ligne est toujours créée dans ce cas.  
+
+## Exploiter le modèle de données
+
+À suivre ...
+
+
+
+ 
