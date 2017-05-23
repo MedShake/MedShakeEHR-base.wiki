@@ -34,7 +34,7 @@ Un mot sur un cas particulier : MedShakeEHR étant multiutilisateur, il faut pr�
 
 ## Exploiter le modèle de données
 
-### Tout est formulaire
+### Récolter des données : tout est formulaire !
 
 Quand on crée un modèle de données, c'est pour pouvoir l'exploiter ! Et pour fournir des données, disons-le autrement dans le contexte qui nous intéresse ici, pour remplir un dossier patient, il faut un formulaire qui permet la saisie ! 
 
@@ -49,5 +49,20 @@ MedShake EHR m'a attribué un identifiant chiffré pour mon formulaire de consul
 Voilà comment sur MedShakeEHR on passe d'un modèle de données à des formulaires interactifs. 
 
 Cela est tellement pratique que tout dans le logiciel se base sur ce modèle : paiement, modèle de courrier, indexation des documents reçus ... même le formulaire de login des utilisateurs ...
+
+## Transformer et exporter les données 
+
+Recueillir des données est une chose, mais en général quand elles sont saisies il faut bien les transformer pour les exporter de la base de données vers une autre forme. La plupart du temps, cela se traduit par en générer des versions imprimables.
+
+Sur ce point MedShakeEHR est assez simple : quand on souhaite transformer le résultat d'un formulaire, que cela soit une ordonnance, les données d'une consultation ou d'un examen, on extrait l'ensemble des données enregistrées pour le patient concerné et on incruste le tout dans un modèle pré déterminé (template).  
+Pour ce faire, MedShakeEHR ne réinvente pas la roue, il utilise du solide. L'ensemble des modèles sont des templates au format Twig, c'est à dire du HTML dans lequel on a ajouté des tags pour placer nos données au bon endroit. 
+Le HTML généré au final quand Twig a fait son job, a un double avantage : il peut être affiché à l'écran, mais il peut aussi être transformé en PDF facilement (Dompdf). 
+
+On peut résumer les choses ainsi :  
+extraction des données => action de Twig => HTML final pour affichache ou génération d'un PDF.
+
+Pour les plus amateurs de technique, on signalera qu'une étape supplémentaire existe juste avant de demander à Twig d'agir. Ainsi il est possible, formulaire par formulaire ou type de donnée par type de donnée, de faire calculer par MedShake tout un tas de données complémentaires qui serviront dans la version finale du document. Souvenez-vous par exemple de l'IMC dans l'exemple cité plus haut. Nous aurions pu le faire calculer uniquement à ce stade (voir la class msModuleDataCourrier propre à chaque module, qui agit le plus souvent de concert avec la class msModuleCalcMed).  
+C'est ce processus qui sert à convoquer des données récoltées lors d'examens antérieurs ou des antécédents pour s'en servir au moment présent. 
+
 
 A suivre !
