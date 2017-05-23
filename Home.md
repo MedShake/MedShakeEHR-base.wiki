@@ -1,4 +1,4 @@
-#Bienvenue sur le wiki MedShakeEHR
+# Bienvenue sur le wiki MedShakeEHR !
 
 ## Qu'est-ce que MedShakeEHR ?
 
