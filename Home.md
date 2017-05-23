@@ -14,3 +14,11 @@ Autre avantage : MedshakeEHR peut s'utiliser sur n'importe quel périphérique :
 
 Enfin, en se basant sur les technologies du web, MedShakeEHR repose sur ce qui est surement le plus robuste dans l'informatique d'aujourd'hui : les logiciels web. Bien installés et configurés, ils sont capables de fonctionner plusieurs années sans arrêt, sans plantage et sans baisse de performance au fil du temps. Quoi de mieux pour construire en 2017 un logiciel professionnel durable et performant ?   
   
+## Comment quitter MedShakeEHR ?
+
+Quelle question êtes-vous en train de penser !!! Eh bien non. La théorie est formulée par un brillant acteur du logiciel médical libre ;-) dans la question suivante : "Et si le meilleur moyen de choisir un logiciel n'était pas de se demander avant lequel était le plus simple à quitter ?".  Franchement, on ne peut que se rallier à cette proposition. Si vos données sont dans un cloud, si vos données sont dans un logiciel propriétaire totalement verrouillé, alors vous devrez subir le bon vouloir de l'éditeur avec qui vous avez signé.   
+
+Pour répondre maintenant concrètement à cette question concernant MedShakeEHR il faut considérer 3 points : 
+- le premier et que vos données sont entre vos mains, dans un ordinateur qui vous appartient physiquement.
+- le deuxième est que vos données sont sous un format MySQL, base de données libre, l'une des plus utilisées au monde.
+- le troisième est que la documentation de MedShakeEHR devrait à terme donner toutes les clefs nécessaires à tout type d'export de données.  
