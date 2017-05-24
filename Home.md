@@ -27,7 +27,7 @@ Pour répondre maintenant concrètement à cette question concernant MedShakeEHR
 
 ## Tester MedShakeEHR
 
-Très bientôt ...
+Si vous souhaitez tester MedShakeEHR, consultez cette page dédiée : [Tester MedShakeEHR](https://github.com/MedShake/MedShakeEHR-base/wiki/Tester-MedShakeEHR)
 
 ## Modules disponibles
 
