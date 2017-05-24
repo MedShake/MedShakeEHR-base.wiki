@@ -36,3 +36,7 @@ Nous avons entamé quelques discussions alors n'hésitez pas à prendre contact 
 
 Modules disponibles : 
 - [Gynécologie Obstétrique](https://github.com/MedShake/MedShakeEHR-modGynObs)
+
+## Nous soutenir 
+
+Vous aimer ce projet, vous aimer son esprit ? Que vous soyez utilisateur ou non, vous pouvez nous soutenir via le [formulaire de don du site MedShake.net](https://www.medshake.net/membre/abonnement/) ! Merci par avance à vous ! 
