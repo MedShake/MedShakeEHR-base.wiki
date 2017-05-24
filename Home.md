@@ -24,3 +24,15 @@ Pour répondre maintenant concrètement à cette question concernant MedShakeEHR
 - le premier et que vos données sont entre vos mains, dans un ordinateur qui vous appartient physiquement.
 - le deuxième est que vos données sont sous un format MySQL, base de données libre, l'une des plus utilisées au monde.
 - le troisième est que la documentation de MedShakeEHR devrait à terme donner toutes les clefs nécessaires à tout type d'export de données.  
+
+## Tester MedShakeEHR
+
+Très bientôt ...
+
+## Modules disponibles
+
+Nous proposons notre aide pour la constitution de modules spécifiques à votre spécialité/profession, à condition bien sûr que vous en publiiez les sources sous licence GPL (nous pouvons nous en charger).  
+Nous avons entamé quelques discussions alors n'hésitez pas à prendre contact pour nous rejoindre !
+
+Modules disponibles : 
+- [Gynécologie Obstétrique](https://github.com/MedShake/MedShakeEHR-modGynObs)
