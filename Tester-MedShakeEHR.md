@@ -18,7 +18,7 @@ Concrètement :
 2. téléchargez le disque virtuel correspondant à la version MedShakeEHR + module spécifique que vous souhaitez tester (cf. plus bas) et décompactez-le. 
 3. configurez une nouvelle machine virtuelle dans VirtualBox avec les paramètres suivants :
     - type : Linux
-    - version : Ubuntu (64-bit)
+    - version : Ubuntu (64-bit) ou Ubuntu (32-bit) suivant la version téléchargée et ce que votre ordinateur autorise
     - taille de la mémoire : laissez par défaut
     - disque dur : choisissez le disque dur que vous avez téléchargé et décompacté à l'étape 2 (l'extension du nom du fichier doit être .vdi)
 4. avant de démarrer la machine que vous venez de créer, éditez sa configuration. À l'onglet "Réseau", réglez pour la carte 1 le mode d'accès réseau sur "Accès par pont". 
@@ -31,6 +31,6 @@ Les différents fichiers sont stockés sur le serveur medshake.net
 **Ces disques virtuels ne doivent pas être utilisés en production** et sont là uniquement pour démonstration.  
 **Certaines fonctions sont limitées** car elles ne peuvent être fonctionnelles que sur une installation pleinement configurée pour l'utilisateur (envois par mail par exemple).
   
-- [MedShakeEHR + module Gynécologie Obstétrique](http://www.medshake.net/MedShakeEHRmodGynObs.vdi.7z) - 1.2 Go - sha1 : f1b5892e66c0a7b4f967289e9a6e0406f30fa478
-
+- Ubuntu (64-bit) : [MedShakeEHR + module Gynécologie Obstétrique](http://www.medshake.net/MedShakeEHRmodGynObs.vdi.7z) - 1.2 Go - sha1 : f1b5892e66c0a7b4f967289e9a6e0406f30fa478
+- Ubuntu (32-bit) : bientôt
   
