@@ -32,5 +32,4 @@ Les différents fichiers sont stockés sur le serveur medshake.net
 **Certaines fonctions sont limitées** car elles ne peuvent être fonctionnelles que sur une installation pleinement configurée pour l'utilisateur (envois par mail par exemple).
   
 - Ubuntu (64-bit) : [MedShakeEHR + module Gynécologie Obstétrique](http://www.medshake.net/MedShakeEHRmodGynObs.vdi.7z) - 1.2 Go - sha1 : f1b5892e66c0a7b4f967289e9a6e0406f30fa478
-- Ubuntu (32-bit) : bientôt
-  
+- Ubuntu (32-bit) : [MedShakeEHR + module Gynécologie Obstétrique](http://www.medshake.net/MedShakeEHRmodGynObs-i386.vdi.7z) - 1 Go - sha1 : dc09d13823a10f87ff706baaf0847ca76a2cfda1  
