@@ -27,9 +27,17 @@ Concrètement :
  
 ## Versions MedShakeEHR + module à tester 
 
+### Téléchargements 
+
 Les différents fichiers sont stockés sur le serveur medshake.net  
 **Ces disques virtuels ne doivent pas être utilisés en production** et sont là uniquement pour démonstration.  
 **Certaines fonctions sont limitées** car elles ne peuvent être fonctionnelles que sur une installation pleinement configurée pour l'utilisateur (envois par mail par exemple).
   
 - Ubuntu (64-bit) : [MedShakeEHR + module Gynécologie Obstétrique](http://www.medshake.net/MedShakeEHRmodGynObs.vdi.7z) - 1.2 Go - sha1 : f1b5892e66c0a7b4f967289e9a6e0406f30fa478
 - Ubuntu (32-bit) : [MedShakeEHR + module Gynécologie Obstétrique](http://www.medshake.net/MedShakeEHRmodGynObs-i386.vdi.7z) - 1 Go - sha1 : dc09d13823a10f87ff706baaf0847ca76a2cfda1  
+
+### Remarques importantes 
+
+Un bug est présent sur les VM "MedShakeEHR + module Gynécologie Obstétrique". Il empêche le formulaire Echo gynéco de fonctionner. Il peut être résolu de la façon suivante :  
+Configuration > Données médicales > Données formulaire Echo gynéco > 407 	Indication - Annexes > Éditer.  
+Il suffit à "Valeur par défaut" de remplacer 'Z ' : '' par 'Z' : '', c'est à dire de supprimer l'espace après le Z et son '.  
