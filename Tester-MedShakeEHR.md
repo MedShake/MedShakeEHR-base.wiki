@@ -38,6 +38,10 @@ Les différents fichiers sont stockés sur le serveur medshake.net
 
 ### Remarques importantes 
 
+Les machines virtuelles ne sont pas mises à jour régulièrement. Elles peuvent présenter des bugs. Ci-dessous une liste de ceux connus et corrigés. 
+
 Un bug est présent sur les VM "MedShakeEHR + module Gynécologie Obstétrique". Il empêche le formulaire Echo gynéco de fonctionner. Il peut être résolu de la façon suivante :  
 Configuration > Données médicales > Données formulaire Echo gynéco > 407 	Indication - Annexes > Éditer.  
 Il suffit à "Valeur par défaut" de remplacer 'Z ' : '' par 'Z' : '', c'est à dire de supprimer l'espace après le Z et son '.  
+
+Un second bug empêche une prévisualisation dans l'historique de certaines lignes non encore imprimées. Déclencher la génération du PDF lié résout le problème pour la ligne concernée (recharger la page).
