@@ -32,14 +32,18 @@ Concrètement :
 Les différents fichiers sont stockés sur le serveur medshake.net  
 **Ces disques virtuels ne doivent pas être utilisés en production** et sont là uniquement pour démonstration.  
 **Certaines fonctions sont limitées** car elles ne peuvent être fonctionnelles que sur une installation pleinement configurée pour l'utilisateur (envois par mail par exemple).
-  
-- Ubuntu (64-bit) : [MedShakeEHR + module Gynécologie Obstétrique](http://www.medshake.net/MedShakeEHRmodGynObs.vdi.7z) - 1.2 Go - sha1 : f1b5892e66c0a7b4f967289e9a6e0406f30fa478
-- Ubuntu (32-bit) : [MedShakeEHR + module Gynécologie Obstétrique](http://www.medshake.net/MedShakeEHRmodGynObs-i386.vdi.7z) - 1 Go - sha1 : dc09d13823a10f87ff706baaf0847ca76a2cfda1  
+
+### Version conseillée (la plus à jour)   
+- Ubuntu (64-bit) : [MedShakeEHR + module Gynécologie Obstétrique](http://www.medshake.net/MedShakeEHRmodGynObs.vdi.7z) - 1.1 Go - sha1 : 31ab6b2dc80a1a3ca2c5b69a7b2e51335a95601c (05/07/17)
+
+### Autres versions
+- Ubuntu (32-bit) : [MedShakeEHR + module Gynécologie Obstétrique](http://www.medshake.net/MedShakeEHRmodGynObs-i386.vdi.7z) - 1 Go - sha1 : dc09d13823a10f87ff706baaf0847ca76a2cfda1 (26/05/17) 
 
 ### Remarques importantes 
 
 Les machines virtuelles ne sont pas mises à jour régulièrement. Elles peuvent présenter des bugs. Ci-dessous une liste de ceux connus et corrigés. 
 
+#### Version Ubuntu 32 bit 
 Un bug est présent sur les VM "MedShakeEHR + module Gynécologie Obstétrique". Il empêche le formulaire Echo gynéco de fonctionner. Il peut être résolu de la façon suivante :  
 Configuration > Données médicales > Données formulaire Echo gynéco > 407 	Indication - Annexes > Éditer.  
 Il suffit à "Valeur par défaut" de remplacer 'Z ' : '' par 'Z' : '', c'est à dire de supprimer l'espace après le Z et son '.  
