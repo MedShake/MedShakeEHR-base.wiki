@@ -49,3 +49,9 @@ Configuration > Données médicales > Données formulaire Echo gynéco > 407 	In
 Il suffit à "Valeur par défaut" de remplacer 'Z ' : '' par 'Z' : '', c'est à dire de supprimer l'espace après le Z et son '.  
 
 Un second bug empêche une prévisualisation dans l'historique de certaines lignes non encore imprimées. Déclencher la génération du PDF lié résout le problème pour la ligne concernée (recharger la page).
+
+### Tester la signature sur tablette 
+Rechercher une patiente particulière sur l'écran de recherche. Cliquer au regard de son identité sur l'icône représentant un stylo sur une tablette. La ligne flashe en vert pour spécifier que l'opération est réussie.
+Ouvrir ensuite un navigateur, celui de votre ordinateur ou celui d'une tablette bien réelle, sur http://ADRESSEIP/public/signer/ 
+Suivre la procédure et ouvrir enfin le dossier patient concerné pour y retrouver le consentement enregistré. 
+
